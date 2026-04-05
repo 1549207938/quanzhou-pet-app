@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/25 backdrop-blur-md border border-white/30 shadow-glass rounded-2xl;
+  }
+  
+  .glass-panel-dark {
+    @apply bg-black/20 backdrop-blur-md border border-white/10 shadow-glass rounded-2xl;
+  }
+
+  .text-glow {
+    text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+  }
+
+  /* 隐藏滚动条 */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+
+  /* 3D 翻转工具类 */
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Nunito Sans', sans-serif;
+  background-color: #f3f4f6; /* fallback */
+  color: #374151; /* Slate 700 */
+}
